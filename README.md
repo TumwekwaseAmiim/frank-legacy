@@ -1,4 +1,4 @@
-# Frank Legacy — V1.3.0
+# Frank Legacy — V1.3.2
 A dependency-free, local-first video slideshow editor. No API keys, external services or billing required.
 
 ## Run on Windows
@@ -21,3 +21,9 @@ New original FL monogram icon (not a photograph), application name and installat
 
 ## GitHub Pages
 Create an empty repository named frank-legacy, push the contents of this folder to main, and enable Pages from main / root. All application assets use relative paths. The public repository contains code only; uploaded media remains in the local browser. The hosted origin has separate storage from localhost: export and import project backups to migrate. A backup only includes assets used by that project; download unused audio separately from the library.
+
+## Version 1.3.2
+Visible photo/audio upload buttons, saved media shortcut, mobile bottom navigation, collapsible panels and compact preview. Same project storage and HD rendering engine. Refresh online twice or close and reopen installed app after deployment; do not clear site data.
+
+## V1.3.2 session recovery
+Draft changes are journaled immediately in localStorage and committed to IndexedDB in a short debounce. Project and last-session metadata are committed together. The last selected slide, seek position and panels are restored on launch. Closing or backgrounding attempts an immediate commit. Imported media must finish saving before closing. Browser storage can be cleared or evicted; export backups regularly. No cross-device sync.
